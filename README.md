@@ -1,4 +1,4 @@
-# Roast Your Wi-Fi
+# roast-wifi-20261205
 
 One brutal line roasting my own Wi-Fi, for the make.fun bounty [One Line, No Mercy: Roast Your Wi-Fi](https://make.fun/bounty/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6).
 
